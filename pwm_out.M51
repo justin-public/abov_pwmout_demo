@@ -1,0 +1,657 @@
+BL51 BANKED LINKER/LOCATER V6.22.4.0                                                    10/26/2025  17:33:09  PAGE 1
+
+
+BL51 BANKED LINKER/LOCATER V6.22.4.0, INVOKED BY:
+C:\USERS\COMPRO\APPDATA\LOCAL\KEIL_V5\C51\BIN\BL51.EXE startup.obj, main.obj, A96L116_clock.obj, A96L116_gpio.obj, delay
+>> .obj TO pwm_out RAMSIZE (256) CODE (0X0000-0X3FFF) XDATA (0X0000-0X01FF)
+
+
+MEMORY MODEL: LARGE
+
+
+INPUT MODULES INCLUDED:
+  startup.obj (?C_STARTUP)
+  main.obj (MAIN)
+  A96L116_clock.obj (A96L116_CLOCK)
+  A96L116_gpio.obj (A96L116_GPIO)
+  delay.obj (DELAY)
+
+
+LINK MAP OF MODULE:  pwm_out (?C_STARTUP)
+
+
+            TYPE    BASE      LENGTH    RELOCATION   SEGMENT NAME
+            -----------------------------------------------------
+
+            * * * * * * *   D A T A   M E M O R Y   * * * * * * *
+            REG     0000H     0008H     ABSOLUTE     "REG BANK 0"
+            IDATA   0008H     0001H     UNIT         ?STACK
+
+            * * * * * * *  X D A T A   M E M O R Y  * * * * * * *
+            XDATA   0000H     0006H     UNIT         _XDATA_GROUP_
+                    0006H     008CH                  *** GAP ***
+            XDATA   0092H     0001H     ABSOLUTE     
+            XDATA   0093H     0001H     ABSOLUTE     
+            XDATA   0094H     0001H     ABSOLUTE     
+            XDATA   0095H     0001H     ABSOLUTE     
+                    0096H     0F6AH                  *** GAP ***
+            XDATA   1000H     0001H     ABSOLUTE     
+            XDATA   1001H     0001H     ABSOLUTE     
+                    1002H     0004H                  *** GAP ***
+            XDATA   1006H     0001H     ABSOLUTE     
+            XDATA   1007H     0001H     ABSOLUTE     
+            XDATA   1008H     0001H     ABSOLUTE     
+            XDATA   1009H     0001H     ABSOLUTE     
+            XDATA   100AH     0001H     ABSOLUTE     
+            XDATA   100BH     0001H     ABSOLUTE     
+            XDATA   100CH     0001H     ABSOLUTE     
+            XDATA   100DH     0001H     ABSOLUTE     
+            XDATA   100EH     0001H     ABSOLUTE     
+            XDATA   100FH     0001H     ABSOLUTE     
+            XDATA   1010H     0001H     ABSOLUTE     
+            XDATA   1011H     0001H     ABSOLUTE     
+            XDATA   1012H     0001H     ABSOLUTE     
+            XDATA   1013H     0001H     ABSOLUTE     
+            XDATA   1014H     0001H     ABSOLUTE     
+            XDATA   1015H     0001H     ABSOLUTE     
+            XDATA   1016H     0001H     ABSOLUTE     
+            XDATA   1017H     0001H     ABSOLUTE     
+                    1018H     0048H                  *** GAP ***
+            XDATA   1060H     0001H     ABSOLUTE     
+            XDATA   1061H     0001H     ABSOLUTE     
+BL51 BANKED LINKER/LOCATER V6.22.4.0                                                  10/26/2025  17:33:09  PAGE 2
+
+
+            XDATA   1062H     0001H     ABSOLUTE     
+            XDATA   1063H     0001H     ABSOLUTE     
+            XDATA   1064H     0001H     ABSOLUTE     
+            XDATA   1065H     0001H     ABSOLUTE     
+            XDATA   1066H     0001H     ABSOLUTE     
+            XDATA   1067H     0001H     ABSOLUTE     
+            XDATA   1068H     0001H     ABSOLUTE     
+            XDATA   1069H     0001H     ABSOLUTE     
+            XDATA   106AH     0001H     ABSOLUTE     
+            XDATA   106BH     0001H     ABSOLUTE     
+            XDATA   106CH     0001H     ABSOLUTE     
+            XDATA   106DH     0001H     ABSOLUTE     
+            XDATA   106EH     0001H     ABSOLUTE     
+            XDATA   106FH     0001H     ABSOLUTE     
+                    1070H     0040H                  *** GAP ***
+            XDATA   10B0H     0001H     ABSOLUTE     
+            XDATA   10B1H     0001H     ABSOLUTE     
+            XDATA   10B2H     0001H     ABSOLUTE     
+            XDATA   10B3H     0001H     ABSOLUTE     
+            XDATA   10B4H     0001H     ABSOLUTE     
+            XDATA   10B5H     0001H     ABSOLUTE     
+            XDATA   10B6H     0001H     ABSOLUTE     
+            XDATA   10B7H     0001H     ABSOLUTE     
+            XDATA   10B8H     0001H     ABSOLUTE     
+            XDATA   10B9H     0001H     ABSOLUTE     
+            XDATA   10BAH     0001H     ABSOLUTE     
+            XDATA   10BBH     0001H     ABSOLUTE     
+            XDATA   10BCH     0001H     ABSOLUTE     
+            XDATA   10BDH     0001H     ABSOLUTE     
+            XDATA   10BEH     0001H     ABSOLUTE     
+                    10BFH     3F91H                  *** GAP ***
+            XDATA   5050H     0001H     ABSOLUTE     
+            XDATA   5051H     0001H     ABSOLUTE     
+            XDATA   5052H     0001H     ABSOLUTE     
+            XDATA   5053H     0001H     ABSOLUTE     
+            XDATA   5054H     0001H     ABSOLUTE     
+            XDATA   5055H     0001H     ABSOLUTE     
+            XDATA   5056H     0001H     ABSOLUTE     
+            XDATA   5057H     0001H     ABSOLUTE     
+            XDATA   5058H     0001H     ABSOLUTE     
+                    5059H     0006H                  *** GAP ***
+            XDATA   505FH     0001H     ABSOLUTE     
+
+            * * * * * * *   C O D E   M E M O R Y   * * * * * * *
+            CODE    0000H     0003H     ABSOLUTE     
+                    0003H     0068H                  *** GAP ***
+            CODE    006BH     0003H     ABSOLUTE     
+                    006EH     0792H                  *** GAP ***
+            CODE    0800H     0095H     UNIT         ?PR?_CLOCK_CONFIGUREOSC?A96L116_CLOCK
+            CODE    0895H     005BH     UNIT         ?PR?_NOP_10US_DELAY?DELAY
+            CODE    08F0H     004DH     UNIT         ?PR?_SET_SERVO_US?MAIN
+            CODE    093DH     003CH     UNIT         ?PR?PORT_INIT?MAIN
+            CODE    0979H     003AH     UNIT         ?PR?_PORT_SETOUTPUTLOWPIN?A96L116_GPIO
+            CODE    09B3H     0037H     UNIT         ?PR?_PORT_SETOUTPUTHIGHPIN?A96L116_GPIO
+            CODE    09EAH     0032H     UNIT         ?PR?TIMER1_INIT?MAIN
+            CODE    0A1CH     0031H     UNIT         ?PR?MAIN?MAIN
+            CODE    0A4DH     001AH     UNIT         ?C_C51STARTUP
+BL51 BANKED LINKER/LOCATER V6.22.4.0                                                  10/26/2025  17:33:09  PAGE 3
+
+
+            CODE    0A67H     001AH     UNIT         ?PR?_CLOCK_INITIAL?A96L116_CLOCK
+            CODE    0A81H     000DH     UNIT         ?PR?_TIMER1_SETPPGDUTYCOUNTER?MAIN
+            CODE    0A8EH     000DH     UNIT         ?PR?_TIMER1_SETPPGPERIODCOUNTER?MAIN
+            CODE    0A9BH     0009H     UNIT         ?PR?CLOCK_GETSYSTEMFREQ?A96L116_CLOCK
+            CODE    0AA4H     0005H     UNIT         ?PR?NOP_1US_DELAY?DELAY
+            CODE    0AA9H     0001H     UNIT         ?PR?INT_TIMER1?MAIN
+
+
+
+OVERLAY MAP OF MODULE:   pwm_out (?C_STARTUP)
+
+
+SEGMENT                                           XDATA_GROUP
+  +--> CALLED SEGMENT                           START    LENGTH
+---------------------------------------------------------------
+?C_C51STARTUP                                   -----    -----
+  +--> ?PR?MAIN?MAIN
+
+?PR?MAIN?MAIN                                   0000H    0002H
+  +--> ?PR?PORT_INIT?MAIN
+  +--> ?PR?_CLOCK_INITIAL?A96L116_CLOCK
+  +--> ?PR?TIMER1_INIT?MAIN
+  +--> ?PR?_PORT_SETOUTPUTHIGHPIN?A96L116_GPIO
+  +--> ?PR?_PORT_SETOUTPUTLOWPIN?A96L116_GPIO
+  +--> ?PR?_SET_SERVO_US?MAIN
+
+?PR?_SET_SERVO_US?MAIN                          0002H    0004H
+  +--> ?PR?_TIMER1_SETPPGPERIODCOUNTER?MAIN
+  +--> ?PR?_TIMER1_SETPPGDUTYCOUNTER?MAIN
+
+
+
+SYMBOL TABLE OF MODULE:  pwm_out (?C_STARTUP)
+
+  VALUE           TYPE          NAME
+  ----------------------------------
+
+  -------         MODULE        ?C_STARTUP
+  C:0A4DH         SEGMENT       ?C_C51STARTUP
+  I:0008H         SEGMENT       ?STACK
+  C:0000H         PUBLIC        ?C_STARTUP
+  D:00E0H         SYMBOL        ACC
+  D:00F0H         SYMBOL        B
+  D:0083H         SYMBOL        DPH
+  D:0082H         SYMBOL        DPL
+  N:0000H         SYMBOL        IBPSTACK
+  N:0100H         SYMBOL        IBPSTACKTOP
+  N:0100H         SYMBOL        IDATALEN
+  C:0A50H         SYMBOL        IDATALOOP
+  N:0000H         SYMBOL        PBPSTACK
+  N:0000H         SYMBOL        PBPSTACKTOP
+  N:0000H         SYMBOL        PDATALEN
+  N:0000H         SYMBOL        PDATASTART
+  N:0000H         SYMBOL        PPAGE
+  N:0000H         SYMBOL        PPAGEENABLE
+  D:00A0H         SYMBOL        PPAGE_SFR
+  D:0081H         SYMBOL        SP
+BL51 BANKED LINKER/LOCATER V6.22.4.0                                                  10/26/2025  17:33:09  PAGE 4
+
+
+  C:0A4DH         SYMBOL        STARTUP1
+  N:0000H         SYMBOL        XBPSTACK
+  N:0000H         SYMBOL        XBPSTACKTOP
+  N:0300H         SYMBOL        XDATALEN
+  C:0A5BH         SYMBOL        XDATALOOP
+  N:0000H         SYMBOL        XDATASTART
+  C:0000H         LINE#         94
+  C:0A4DH         LINE#         101
+  C:0A4FH         LINE#         102
+  C:0A50H         LINE#         103
+  C:0A51H         LINE#         104
+  C:0A53H         LINE#         108
+  C:0A56H         LINE#         109
+  C:0A58H         LINE#         113
+  C:0A5AH         LINE#         115
+  C:0A5BH         LINE#         116
+  C:0A5CH         LINE#         117
+  C:0A5DH         LINE#         118
+  C:0A5FH         LINE#         119
+  C:0A61H         LINE#         153
+  C:0A64H         LINE#         157
+  -------         ENDMOD        ?C_STARTUP
+
+  -------         MODULE        MAIN
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:0080H         PUBLIC        P0
+  D:0088H         PUBLIC        P1
+  C:0AA9H         PUBLIC        INT_Timer1
+  D:0090H         PUBLIC        P2
+  X:10B7H         PUBLIC        RTCHR
+  D:00B1H         PUBLIC        P0DB
+  D:00B9H         PUBLIC        P1DB
+  X:10B9H         PUBLIC        RTCWK
+  D:00A8H         PUBLIC        IE
+  X:10BCH         PUBLIC        RTCAMIN
+  D:00B4H         PUBLIC        P0OD
+  D:00BCH         PUBLIC        P1OD
+  X:10BBH         PUBLIC        RTCYR
+  D:00C4H         PUBLIC        P2OD
+  X:1000H         PUBLIC        IRCCTRM
+  X:1060H         PUBLIC        UNIQUEID0
+  X:1061H         PUBLIC        UNIQUEID1
+  X:1062H         PUBLIC        UNIQUEID2
+  X:1001H         PUBLIC        IRCFTRM
+  X:1063H         PUBLIC        UNIQUEID3
+  X:1064H         PUBLIC        UNIQUEID4
+  X:1065H         PUBLIC        UNIQUEID5
+  X:1066H         PUBLIC        UNIQUEID6
+  X:10B3H         PUBLIC        RTCSCTH
+  X:1067H         PUBLIC        UNIQUEID7
+  X:5056H         PUBLIC        FCCR
+  X:1068H         PUBLIC        UNIQUEID8
+  X:1069H         PUBLIC        UNIQUEID9
+  X:1007H         PUBLIC        T0CAPH
+  X:10B2H         PUBLIC        RTCSCTL
+  X:100FH         PUBLIC        T1CAPH
+  X:1017H         PUBLIC        T2CAPH
+BL51 BANKED LINKER/LOCATER V6.22.4.0                                                  10/26/2025  17:33:09  PAGE 5
+
+
+  X:100BH         PUBLIC        T1ADRH
+  X:1006H         PUBLIC        T0CAPL
+  D:00B5H         PUBLIC        P0PU
+  C:0A1CH         PUBLIC        main
+  X:0093H         PUBLIC        ADCCRH
+  X:1013H         PUBLIC        T2ADRH
+  X:100EH         PUBLIC        T1CAPL
+  X:100DH         PUBLIC        T1BDRH
+  D:00BDH         PUBLIC        P1PU
+  X:0095H         PUBLIC        ADCDRH
+  X:1016H         PUBLIC        T2CAPL
+  X:1015H         PUBLIC        T2BDRH
+  D:00C5H         PUBLIC        P2PU
+  C:08F0H         PUBLIC        _set_servo_us
+  X:100AH         PUBLIC        T1ADRL
+  X:5051H         PUBLIC        FCEARH
+  X:0092H         PUBLIC        ADCCRL
+  X:1012H         PUBLIC        T2ADRL
+  X:100CH         PUBLIC        T1BDRL
+  X:0094H         PUBLIC        ADCDRL
+  X:1014H         PUBLIC        T2BDRL
+  X:5055H         PUBLIC        FCEARL
+  X:5053H         PUBLIC        FCEARM
+  D:00B7H         PUBLIC        P0FSRH
+  D:00BFH         PUBLIC        P1FSRH
+  X:5050H         PUBLIC        FCSARH
+  D:00B6H         PUBLIC        P0FSRL
+  D:00BEH         PUBLIC        P1FSRL
+  C:0A81H         PUBLIC        _Timer1_SetPPGDutyCounter
+  D:00C6H         PUBLIC        P2FSRL
+  X:5054H         PUBLIC        FCSARL
+  X:5052H         PUBLIC        FCSARM
+  D:00D1H         PUBLIC        PPCLKEN0
+  D:00AAH         PUBLIC        IE2
+  D:00D9H         PUBLIC        PPCLKEN1
+  X:10B4H         PUBLIC        RTCECR
+  X:10BDH         PUBLIC        RTCAHR
+  X:10B5H         PUBLIC        RTCSEC
+  X:10B1H         PUBLIC        RTCCRH
+  X:106AH         PUBLIC        UNIQUEID10
+  X:10B8H         PUBLIC        RTCDAY
+  X:106BH         PUBLIC        UNIQUEID11
+  X:106CH         PUBLIC        UNIQUEID12
+  C:09EAH         PUBLIC        Timer1_init
+  X:106DH         PUBLIC        UNIQUEID13
+  X:10B0H         PUBLIC        RTCCRL
+  X:106EH         PUBLIC        UNIQUEID14
+  X:106FH         PUBLIC        UNIQUEID15
+  X:10BEH         PUBLIC        RTCAWK
+  X:10B6H         PUBLIC        RTCMIN
+  X:10BAH         PUBLIC        RTCMTH
+  X:505FH         PUBLIC        LVRIDR
+  C:093DH         PUBLIC        port_init
+  D:00B3H         PUBLIC        P0IOH
+  D:00BBH         PUBLIC        P1IOH
+  X:1009H         PUBLIC        T1CRH
+  X:1011H         PUBLIC        T2CRH
+BL51 BANKED LINKER/LOCATER V6.22.4.0                                                  10/26/2025  17:33:09  PAGE 6
+
+
+  D:00B2H         PUBLIC        P0IOL
+  D:00BAH         PUBLIC        P1IOL
+  X:1008H         PUBLIC        T1CRL
+  D:00C2H         PUBLIC        P2IOL
+  X:5057H         PUBLIC        FCDRH
+  X:1010H         PUBLIC        T2CRL
+  X:5058H         PUBLIC        FCDRL
+  C:0A8EH         PUBLIC        _Timer1_SetPPGPeriodCounter
+  -------         PROC          _SET_SERVO_US
+  D:0003H         SYMBOL        pwm_no
+  D:0004H         SYMBOL        pulse_us
+  -------         DO            
+  X:0002H         SYMBOL        p_cnt
+  X:0004H         SYMBOL        duty_cnt
+  -------         ENDDO         
+  C:08F0H         LINE#         49
+  C:08F2H         LINE#         50
+  C:08F2H         LINE#         51
+  C:08FCH         LINE#         54
+  C:0909H         LINE#         55
+  C:0916H         LINE#         57
+  C:0923H         LINE#         59
+  C:0926H         LINE#         60
+  C:0926H         LINE#         63
+  C:0926H         LINE#         65
+  C:0926H         LINE#         66
+  C:0931H         LINE#         67
+  C:093CH         LINE#         68
+  C:093CH         LINE#         69
+  -------         ENDPROC       _SET_SERVO_US
+  -------         PROC          MAIN
+  -------         DO            
+  X:0000H         SYMBOL        i
+  -------         ENDDO         
+  C:0A1CH         LINE#         71
+  C:0A1CH         LINE#         72
+  C:0A1CH         LINE#         73
+  C:0A23H         LINE#         75
+  C:0A26H         LINE#         76
+  C:0A29H         LINE#         77
+  C:0A2EH         LINE#         78
+  C:0A31H         LINE#         79
+  C:0A34H         LINE#         83
+  C:0A3BH         LINE#         84
+  C:0A42H         LINE#         89
+  C:0A42H         LINE#         90
+  C:0A42H         LINE#         91
+  C:0A4BH         LINE#         93
+  -------         ENDPROC       MAIN
+  -------         PROC          INT_TIMER1
+  C:0AA9H         LINE#         100
+  C:0AA9H         LINE#         104
+  -------         ENDPROC       INT_TIMER1
+  -------         PROC          TIMER1_INIT
+  C:09EAH         LINE#         109
+  C:09EAH         LINE#         110
+  C:09EAH         LINE#         112
+BL51 BANKED LINKER/LOCATER V6.22.4.0                                                  10/26/2025  17:33:09  PAGE 7
+
+
+  C:09EDH         LINE#         115
+  C:09F3H         LINE#         117
+  C:09F9H         LINE#         121
+  C:09FFH         LINE#         122
+  C:0A05H         LINE#         125
+  C:0A0BH         LINE#         126
+  C:0A11H         LINE#         128
+  C:0A14H         LINE#         129
+  C:0A1BH         LINE#         130
+  -------         ENDPROC       TIMER1_INIT
+  -------         PROC          PORT_INIT
+  C:093DH         LINE#         132
+  C:093DH         LINE#         133
+  C:093DH         LINE#         136
+  C:0940H         LINE#         137
+  C:0943H         LINE#         138
+  C:0945H         LINE#         139
+  C:0948H         LINE#         140
+  C:094BH         LINE#         141
+  C:094DH         LINE#         142
+  C:094FH         LINE#         143
+  C:0952H         LINE#         144
+  C:0955H         LINE#         147
+  C:0958H         LINE#         148
+  C:095AH         LINE#         149
+  C:095CH         LINE#         151
+  C:095FH         LINE#         153
+  C:0962H         LINE#         155
+  C:0964H         LINE#         156
+  C:0966H         LINE#         157
+  C:0968H         LINE#         158
+  C:096AH         LINE#         161
+  C:096DH         LINE#         162
+  C:096FH         LINE#         163
+  C:0971H         LINE#         164
+  C:0974H         LINE#         165
+  C:0976H         LINE#         166
+  C:0978H         LINE#         167
+  -------         ENDPROC       PORT_INIT
+  -------         PROC          _TIMER1_SETPPGDUTYCOUNTER
+  D:0004H         SYMBOL        count
+  C:0A81H         LINE#         169
+  C:0A83H         LINE#         170
+  C:0A83H         LINE#         171
+  C:0A88H         LINE#         172
+  C:0A8DH         LINE#         173
+  -------         ENDPROC       _TIMER1_SETPPGDUTYCOUNTER
+  -------         PROC          _TIMER1_SETPPGPERIODCOUNTER
+  D:0004H         SYMBOL        count
+  C:0A8EH         LINE#         175
+  C:0A90H         LINE#         176
+  C:0A90H         LINE#         177
+  C:0A95H         LINE#         178
+  C:0A9AH         LINE#         179
+  -------         ENDPROC       _TIMER1_SETPPGPERIODCOUNTER
+  -------         ENDMOD        MAIN
+
+BL51 BANKED LINKER/LOCATER V6.22.4.0                                                  10/26/2025  17:33:09  PAGE 8
+
+
+  -------         MODULE        A96L116_CLOCK
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  C:0A9BH         PUBLIC        Clock_GetSystemFreq
+  C:0A67H         PUBLIC        _Clock_Initial
+  D:008AH         PUBLIC        SCCR
+  D:00BFH         PUBLIC        P1FSRH
+  D:00BEH         PUBLIC        P1FSRL
+  C:0800H         PUBLIC        _Clock_ConfigureOSC
+  D:00BBH         PUBLIC        P1IOH
+  D:00BAH         PUBLIC        P1IOL
+  D:00C8H         PUBLIC        OSCCR
+  -------         PROC          _CLOCK_INITIAL
+  D:0007H         SYMBOL        clock_sel
+  -------         DO            
+  D:0006H         SYMBOL        temp_reg
+  -------         ENDDO         
+  C:0A67H         LINE#         47
+  C:0A67H         LINE#         48
+  C:0A67H         LINE#         50
+  C:0A6DH         LINE#         51
+  C:0A6DH         LINE#         53
+  C:0A70H         LINE#         55
+  C:0A72H         LINE#         56
+  C:0A76H         LINE#         57
+  C:0A7DH         LINE#         58
+  C:0A7FH         LINE#         59
+  C:0A80H         LINE#         60
+  C:0A80H         LINE#         61
+  -------         ENDPROC       _CLOCK_INITIAL
+  -------         PROC          _CLOCK_CONFIGUREOSC
+  D:0007H         SYMBOL        osc_sel
+  D:0005H         SYMBOL        irc_div
+  D:0003H         SYMBOL        osc_enable
+  -------         DO            
+  D:0006H         SYMBOL        temp_reg
+  -------         ENDDO         
+  C:0800H         LINE#         85
+  C:0800H         LINE#         86
+  C:0800H         LINE#         89
+  C:0803H         LINE#         90
+  C:0803H         LINE#         91
+  C:0806H         LINE#         92
+  C:0806H         LINE#         94
+  C:0809H         LINE#         95
+  C:080AH         LINE#         96
+  C:0812H         LINE#         97
+  C:0812H         LINE#         98
+  C:0814H         LINE#         100
+  C:081BH         LINE#         102
+  C:081EH         LINE#         103
+  C:0827H         LINE#         105
+  C:0829H         LINE#         106
+  C:082AH         LINE#         107
+  C:082AH         LINE#         108
+  C:082BH         LINE#         109
+  C:0830H         LINE#         110
+  C:0830H         LINE#         111
+BL51 BANKED LINKER/LOCATER V6.22.4.0                                                  10/26/2025  17:33:09  PAGE 9
+
+
+  C:0833H         LINE#         112
+  C:0833H         LINE#         114
+  C:0835H         LINE#         115
+  C:0838H         LINE#         116
+  C:083AH         LINE#         117
+  C:083BH         LINE#         118
+  C:0840H         LINE#         119
+  C:0840H         LINE#         121
+  C:0843H         LINE#         122
+  C:0846H         LINE#         123
+  C:0849H         LINE#         125
+  C:084BH         LINE#         126
+  C:084EH         LINE#         127
+  C:084EH         LINE#         128
+  C:084EH         LINE#         129
+  C:0850H         LINE#         130
+  C:0855H         LINE#         131
+  C:0855H         LINE#         132
+  C:0858H         LINE#         133
+  C:0858H         LINE#         135
+  C:085AH         LINE#         136
+  C:085DH         LINE#         137
+  C:085FH         LINE#         138
+  C:0860H         LINE#         139
+  C:0865H         LINE#         140
+  C:0865H         LINE#         142
+  C:0868H         LINE#         143
+  C:086BH         LINE#         144
+  C:086EH         LINE#         146
+  C:0870H         LINE#         147
+  C:0872H         LINE#         148
+  C:0874H         LINE#         149
+  C:0874H         LINE#         150
+  C:0875H         LINE#         151
+  C:087AH         LINE#         152
+  C:087AH         LINE#         153
+  C:087DH         LINE#         154
+  C:087DH         LINE#         156
+  C:087FH         LINE#         157
+  C:0882H         LINE#         158
+  C:0884H         LINE#         159
+  C:0885H         LINE#         160
+  C:0889H         LINE#         161
+  C:0889H         LINE#         163
+  C:088BH         LINE#         164
+  C:0892H         LINE#         165
+  C:0894H         LINE#         166
+  C:0894H         LINE#         167
+  C:0894H         LINE#         168
+  -------         ENDPROC       _CLOCK_CONFIGUREOSC
+  -------         PROC          CLOCK_GETSYSTEMFREQ
+  C:0A9BH         LINE#         175
+  C:0A9BH         LINE#         176
+  C:0A9BH         LINE#         177
+  C:0AA3H         LINE#         178
+  -------         ENDPROC       CLOCK_GETSYSTEMFREQ
+  -------         ENDMOD        A96L116_CLOCK
+BL51 BANKED LINKER/LOCATER V6.22.4.0                                                  10/26/2025  17:33:09  PAGE 10
+
+
+
+  -------         MODULE        A96L116_GPIO
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:0080H         PUBLIC        P0
+  D:0088H         PUBLIC        P1
+  D:0090H         PUBLIC        P2
+  C:09B3H         PUBLIC        _Port_SetOutputHighpin
+  C:0979H         PUBLIC        _Port_SetOutputLowpin
+  -------         PROC          _PORT_SETOUTPUTHIGHPIN
+  D:0007H         SYMBOL        port
+  D:0005H         SYMBOL        pin
+  C:09B3H         LINE#         289
+  C:09B3H         LINE#         290
+  C:09B3H         LINE#         291
+  C:09BEH         LINE#         292
+  C:09BEH         LINE#         293
+  C:09BEH         LINE#         294
+  C:09CBH         LINE#         295
+  C:09CCH         LINE#         296
+  C:09CCH         LINE#         297
+  C:09D9H         LINE#         298
+  C:09DAH         LINE#         299
+  C:09DAH         LINE#         300
+  C:09E9H         LINE#         301
+  C:09E9H         LINE#         302
+  C:09E9H         LINE#         303
+  C:09E9H         LINE#         304
+  C:09E9H         LINE#         305
+  -------         ENDPROC       _PORT_SETOUTPUTHIGHPIN
+  -------         PROC          _PORT_SETOUTPUTLOWPIN
+  D:0007H         SYMBOL        port
+  D:0005H         SYMBOL        pin
+  C:0979H         LINE#         314
+  C:0979H         LINE#         315
+  C:0979H         LINE#         317
+  C:0984H         LINE#         318
+  C:0984H         LINE#         319
+  C:0984H         LINE#         320
+  C:0992H         LINE#         321
+  C:0993H         LINE#         322
+  C:0993H         LINE#         323
+  C:09A1H         LINE#         324
+  C:09A2H         LINE#         325
+  C:09A2H         LINE#         326
+  C:09B2H         LINE#         327
+  C:09B2H         LINE#         328
+  C:09B2H         LINE#         329
+  C:09B2H         LINE#         330
+  C:09B2H         LINE#         331
+  -------         ENDPROC       _PORT_SETOUTPUTLOWPIN
+  -------         ENDMOD        A96L116_GPIO
+
+  -------         MODULE        DELAY
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  C:0AA4H         PUBLIC        NOP_1us_Delay
+  C:0895H         PUBLIC        _NOP_10us_Delay
+  -------         PROC          NOP_1US_DELAY
+BL51 BANKED LINKER/LOCATER V6.22.4.0                                                  10/26/2025  17:33:09  PAGE 11
+
+
+  C:0AA4H         LINE#         34
+  C:0AA4H         LINE#         35
+  C:0AA4H         LINE#         37
+  C:0AA8H         LINE#         40
+  -------         ENDPROC       NOP_1US_DELAY
+  -------         PROC          _NOP_10US_DELAY
+  D:0006H         SYMBOL        delay
+  -------         DO            
+  D:0004H         SYMBOL        i
+  -------         ENDDO         
+  C:0895H         LINE#         59
+  C:0895H         LINE#         60
+  C:0895H         LINE#         64
+  C:0898H         LINE#         65
+  C:089BH         LINE#         66
+  C:089EH         LINE#         67
+  C:08A1H         LINE#         68
+  C:08A4H         LINE#         69
+  C:08A7H         LINE#         70
+  C:08AAH         LINE#         71
+  C:08ADH         LINE#         74
+  C:08B6H         LINE#         78
+  C:08C8H         LINE#         79
+  C:08C8H         LINE#         81
+  C:08CBH         LINE#         82
+  C:08CEH         LINE#         83
+  C:08D1H         LINE#         84
+  C:08D4H         LINE#         85
+  C:08D7H         LINE#         86
+  C:08DAH         LINE#         87
+  C:08DDH         LINE#         88
+  C:08E0H         LINE#         90
+  C:08E7H         LINE#         91
+  C:08EEH         LINE#         93
+  C:08EFH         LINE#         94
+  -------         ENDPROC       _NOP_10US_DELAY
+  -------         ENDMOD        DELAY
+
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?_CLOCK_CONFIGUREOSC?A96L116_CLOCK
+
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?CLOCK_GETSYSTEMFREQ?A96L116_CLOCK
+
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?_NOP_10US_DELAY?DELAY
+
+******************************************************************************
+* RESTRICTED VERSION WITH 0800H BYTE CODE SIZE LIMIT; USED: 02B0H BYTE (33%) *
+******************************************************************************
+
+Program Size: data=9.0 xdata=71 code=688
+LINK/LOCATE RUN COMPLETE.  3 WARNING(S),  0 ERROR(S)

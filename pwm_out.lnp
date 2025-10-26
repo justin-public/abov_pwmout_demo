@@ -1,0 +1,9 @@
+"startup.obj",
+"main.obj",
+"A96L116_clock.obj",
+"A96L116_gpio.obj",
+"delay.obj" 
+TO "pwm_out" 
+RAMSIZE(256) 
+CODE( 0X0000-0X3FFF )
+XDATA( 0X0000-0X01FF )
